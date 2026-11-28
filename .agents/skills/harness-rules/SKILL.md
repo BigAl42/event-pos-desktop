@@ -30,6 +30,8 @@ See [Harness Rules — Model](/okf/concepts/harness-rules-model.md) for tiers (m
 
 v0.7 adds: view navigation/drilldowns, CRUD completeness, user feedback, integration path verification, CLI agent friendly.
 
+After substantial work in a **consumer** repo, use skill `harness2-improvement-proposal` to draft package improvements (Harness2 loop).
+
 All bundle text is English — see [English Language](/okf/harness-rules/english-language.md).
 
 ## Spec
