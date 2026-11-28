@@ -1,0 +1,14 @@
+---
+description: Harness Rule: All text and documentation must be written in English
+globs: "**"
+---
+
+# Harness Rule: English Language
+
+Write **all text and documentation in English**, unless the user explicitly requests another language.
+
+In scope: README, OKF docs, code comments, commits, PRs, agent responses (default English).
+
+Exceptions: project i18n assets by design; user may ask for replies in their language.
+
+Source: `okf/harness-rules/english-language.md`

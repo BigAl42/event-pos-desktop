@@ -1,0 +1,22 @@
+---
+description: Concrete quality gates — tests, frontend build, Tauri release build
+alwaysApply: true
+---
+
+# Kassensystem — Quality gates
+
+Harness rule `quality-gates` applies. Concrete commands:
+
+## Tests
+
+- Before every commit: `npm run test:all` (Vitest frontend + `cargo test --features test` in `src-tauri/`).
+- Do not commit with failing or skipped tests.
+
+## Build
+
+1. `npm run build` (`tsc -b && vite build`)
+2. `npx tauri build` before commit-ready (especially when Rust/Tauri/deps changed). Hook may omit full Tauri build for runtime; run manually then.
+
+## Husky
+
+`.husky/pre-commit` runs `npm run test:all` and `npm run build`. CI may set `HUSKY=0`.

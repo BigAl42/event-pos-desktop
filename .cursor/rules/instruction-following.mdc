@@ -1,0 +1,16 @@
+---
+description: Harness Rule: Follow all instructions from user rules, tools, system, and skills completely
+globs: "**"
+---
+
+# Harness Rule: Instruction Following
+
+Follow **all** instructions from user rules, tool descriptions, system reminders, skills, and MCP servers precisely and completely.
+
+- Do not partially apply or skip them
+- Follow skill and tool requirements instead of improvising
+- Use MCP tools when they fit the task
+
+Priority: user > project rules > harness rules > best practices.
+
+Source: `okf/harness-rules/instruction-following.md`

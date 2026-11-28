@@ -50,3 +50,7 @@ src-tauri/*.csv
 # Test / coverage (optional)
 coverage/
 .nyc_output/
+
+
+# APM dependencies
+apm_modules/

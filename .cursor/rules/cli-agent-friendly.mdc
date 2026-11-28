@@ -1,0 +1,14 @@
+---
+description: Harness Rule: CLIs for agents — JSON stdout, exit codes, idempotent mutators
+globs:
+  - "**/cli/**"
+  - "**/bin/**"
+  - "**/*cli*.{py,rs,go,js,ts}"
+  - "**/commands/**"
+---
+
+# Harness Rule: CLI Agent Friendly
+
+Commands support structured JSON on stdout, stderr for progress, documented exit codes, idempotent state changes where possible. `--help` documents JSON and error codes.
+
+Source: `okf/harness-rules/cli-agent-friendly.md`

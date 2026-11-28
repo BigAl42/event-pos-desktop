@@ -1,9 +1,11 @@
 ---
-description: Generische Regeln für View-Architektur, Read-Only-Ansichten und Drilldowns im Kassensystem
+description: Kassensystem — Tauri view wiring, Rollen, Formatierung (Harness view-navigation-and-drilldowns für Prinzipien)
 alwaysApply: true
 ---
 
 # View-Architektur, Read-Only-Ansichten & Drilldowns
+
+Portable Prinzipien: Harness-Regel `view-navigation-and-drilldowns`. Hier: Kassensystem-Konkretes.
 
 - **Klare Trennung von Read-Only- und Mutations-Ansichten**
   - Views, die als „Nebenkasse“ oder „Read-Only“-Ansichten dienen, dürfen **keine** schreibenden Operationen ausführen (keine Create/Update/Delete, kein Import/Sync von Stammdaten).

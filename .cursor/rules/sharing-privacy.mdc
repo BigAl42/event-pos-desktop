@@ -1,0 +1,20 @@
+---
+description: Harness Rule: Membership-scoped sharing — invite by identifier, never list all accounts
+globs:
+  - "**/acl/**"
+  - "**/access/**"
+  - "**/auth/**"
+  - "**/invite*"
+  - "**/member*"
+  - "**/membership*"
+  - "**/sharing*"
+  - "**/workspace*"
+  - "**/tenant*"
+  - "**/team*"
+---
+
+# Harness Rule: Sharing Privacy
+
+Share via membership groups, not a global user directory. Invite by email/opaque id only. Never account pickers over all users. Pending vs active members stay distinct.
+
+Source: `okf/harness-rules/sharing-privacy.md`

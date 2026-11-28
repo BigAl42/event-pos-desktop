@@ -1,0 +1,12 @@
+---
+description: Harness Rule: Visible success/failure for user actions — no silent no-ops
+globs:
+  - "**/*.{tsx,jsx,vue,svelte}"
+  - "**/components/**"
+---
+
+# Harness Rule: User Action Feedback
+
+Primary actions show pending → success or concrete failure near the control. Async returns structured results. Queued work shows status on the originating screen until durable outcome.
+
+Source: `okf/harness-rules/user-action-feedback.md`

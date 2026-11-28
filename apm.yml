@@ -1,0 +1,9 @@
+name: kassensystem
+version: 0.0.0
+targets:
+  - cursor
+dependencies:
+  apm:
+    - BigAl42/development-harness#v0.7.0
+  mcp: []
+includes: auto
