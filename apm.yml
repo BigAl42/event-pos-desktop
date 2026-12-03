@@ -4,6 +4,6 @@ targets:
   - cursor
 dependencies:
   apm:
-    - BigAl42/development-harness#v0.7.1
+    - BigAl42/development-harness#v0.8.0
   mcp: []
 includes: auto

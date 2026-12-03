@@ -2,40 +2,48 @@
 name: integrating-development-harness
 description: >-
   Integrate BigAl42/development-harness into a consumer repo via APM (apm.yml,
-  install, compile, dedupe local Cursor/AGENTS rules). Use when adding or
-  upgrading the harness dependency, or when the user asks to wire harness rules
-  into a project.
+  install, compile, dedupe local rules). Covers Cursor, Devin (windsurf target),
+  and .agents/skills layout. Use when adding or upgrading the harness dependency.
 ---
 
 # Integrating development-harness
 
-Follow the playbook [Consumer Integration](/okf/guides/consumer-integration.md) in the harness package. Summary workflow below.
+Follow the playbook [Consumer Integration](/okf/guides/consumer-integration.md). Deploy policy: [Consumer Harness Policy](/okf/guides/consumer-harness-policy.md).
 
 ## When
 
 - User asks to add/upgrade `BigAl42/development-harness`
 - Repo has no `apm.yml` harness dep yet, or pin is outdated
 - Local rules heavily duplicate portable principles
+- User mentions Devin Desktop / Devin CLI
 
 ## Do
 
 1. Ensure APM CLI: `curl -sSL https://aka.ms/apm-unix | sh` if `apm` missing  
 2. Create/update root `apm.yml`:
-   - `dependencies.apm`: `BigAl42/development-harness#v0.7.1` (or newer tag the user names)
-   - Default `targets: [cursor]` unless the user asks for more harnesses  
+   - `dependencies.apm`: `BigAl42/development-harness#v0.8.0` (or newer tag the user names)
+   - Default `targets: [cursor]`; add `windsurf` when the user uses **Devin Desktop**  
 3. Run `apm install`, then `apm compile --validate`, then `apm compile`  
 4. Commit `apm.yml` and `apm.lock.yaml`  
 5. Deduplicate local `.cursor/rules/` and `AGENTS.md` using the playbook checklist  
-6. Keep concrete quality-gate **commands** and stack/domain rules in the consumer  
-7. If this is a UI product and root `DESIGN.md` is missing, create it with skill `authoring-design-md` (same PR or follow-up — ask if unclear)  
-8. Open a PR: harness dep + dedupe summary; no unrelated product work  
+6. Put **project skills** under **`.agents/skills/<name>/SKILL.md`** — not only `.cursor/skills/`  
+7. Keep concrete quality-gate **commands** and stack/domain rules in the consumer  
+8. If UI product and root `DESIGN.md` is missing, use skill `authoring-design-md` (ask if unclear)  
+9. Document deploy Strategy A or B in consumer README (one sentence)  
+10. Open a PR: harness dep + dedupe summary; no unrelated product work  
+
+## Devin notes
+
+- APM target name is `windsurf`, not `devin`  
+- `AGENTS.md` auto-context is ~16 KiB on Devin — keep always-on text lean; use skills for situational flows  
+- Devin can import `.cursor/rules` — `windsurf` + `compile` is still recommended for Devin-primary repos  
 
 ## Do not
 
-- Hand-edit generated files from the harness package  
-- Put project-specific commands, domain paths, or product colors into the harness package  
-- Create a full `okf/` baseline unless the user asks  
-- Expand `targets` beyond Cursor unless requested  
+- Hand-edit generated harness deploy files  
+- Put project commands, domain paths, or product colors into the harness package  
+- Create full `okf/` baseline unless the user asks  
+- Use `.cursor/skills/` as the only home for portable project skills when Devin or Codex are in scope  
 
 ## Priority
 
@@ -44,7 +52,8 @@ User instruction > consumer project rules / `AGENTS.md` > harness rules > best p
 ## Related
 
 - Playbook: `okf/guides/consumer-integration.md`  
+- Reference: `okf/concepts/agents-directory-layout.md`  
 - Skill `authoring-design-md` — consumer `DESIGN.md`  
 - [Harness Deployment](/okf/reference/harness-deployment.md)  
-- Skill `harness-rules` — authoring/maintaining the harness package itself
-- Skill `authoring-project-rules` — consumer `.mdc` without dupes
+- Skill `harness-rules` — authoring/maintaining the harness package itself  
+- Skill `authoring-project-rules` — consumer `.mdc` without dupes  
