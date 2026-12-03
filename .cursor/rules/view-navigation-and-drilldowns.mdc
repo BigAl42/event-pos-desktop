@@ -10,6 +10,6 @@ globs:
 
 # Harness Rule: View Navigation and Drilldowns
 
-Read-only views do not mutate. Aggregations live in the domain layer. Drilldowns use explicit controls and dedicated view state — not row-click traps or nested overlays. Wire new views completely; back returns to business context.
+Read-only views do not mutate. Aggregations live in the domain layer. Drilldowns use explicit controls and dedicated view state — not row-click traps or nested overlays. Wire new views completely; back returns to business context. Ops areas: overview-first, first-class nav when live status + tuning belong together; no page-covering dialogs for routine tuning.
 
 Source: `okf/harness-rules/view-navigation-and-drilldowns.md`
