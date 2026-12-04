@@ -5,24 +5,10 @@ alwaysApply: true
 
 # App-Übersicht aktuell halten (kurz & präzise)
 
-Wenn sich Anforderungen, UX-Flows oder Architektur ändern, muss `APP_OVERVIEW.md` **im selben Schritt** aktualisiert werden.
+Harness-Skill **`maintaining-living-project-summary`** + Playbook *Living Project Summary* (nach `apm install` unter `.agents/skills/`). Diese Regel pinnt nur **diese Repo-Datei**: `APP_OVERVIEW.md`.
 
-- **Wann aktualisieren?**
-  - Neue/entfernte Views, neue Navigation/Drilldowns, geänderte Rollen (Master/Slave/Nebenkasse).
-  - Neue Commands/Backend-APIs, neue/angepasste Aggregationen.
-  - Änderungen an Datenmodell/Migrationen/SQLite-Speicherort.
-  - Neue Test-/Build-Skripte oder Commit-Qualitätsregeln.
-  - Neue Hilfe-/Handbuch-Kapitel oder -Einstiege (Inhalte unter `docs/handbuch/`; siehe auch Regel „Vite-Build, Bundle-Größe & Handbuch“).
+Wenn sich Anforderungen, UX-Flows oder Architektur ändern, `APP_OVERVIEW.md` **im selben Schritt** aktualisieren.
 
-- **Wie aktualisieren (Qualitätskriterien)?**
-  - **Kurz**: bevorzugt Bulletpoints; keine langen Erklärtexte.
-  - **Präzise**: nur Dinge, die „wie funktioniert die App gerade?“ beantworten.
-  - **Stabil**: Begriffe/Dateipfade so wählen, dass sie länger gültig bleiben.
-  - **Pflegeleicht**: Zielgröße grob **< 120 Zeilen**; doppelte Details vermeiden (lieber auf bestehende Dateien verweisen).
-
-- **Mini-Checkliste**
-  - Passt „Phase/Stand“ noch?
-  - Stimmen Kern-Workflows (Kasse/Abrechnung/Einstellungen) und Rollen?
-  - Sind zentrale Pfade/Komponenten/Commands weiterhin korrekt benannt?
-  - Sind Regeln zu Read-only/Drilldowns/Aggregationen weiterhin erfüllt und ggf. ergänzt?
-
+- **Wann:** neue/entfernte Views, Navigation/Drilldowns, Rollen (Master/Slave/Nebenkasse); neue Tauri-Commands/APIs/Aggregationen; Datenmodell/Migrationen; Test-/Build-/Commit-Gates; neue Handbuch-Einstiege (`docs/handbuch/` — vgl. „Vite-Build, Bundle-Größe & Handbuch“).
+- **Wie:** Bulletpoints, stabil, grob **unter 120 Zeilen**, Kernfrage „Wie funktioniert die App gerade?“
+- **Mini-Check:** Phase/Stand, Kern-Workflows/Rollen, zentrale Pfade/Commands, Read-only/Drilldown/Aggregation noch korrekt.
