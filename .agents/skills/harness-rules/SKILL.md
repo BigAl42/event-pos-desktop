@@ -46,6 +46,8 @@ v0.8.1 adds: rule `list-catalog-ux`, guide form overlays on lists, skill `buildi
 
 v0.9.0 adds: agent engineering skill bundle — see [Agent Engineering Skills](/okf/guides/agent-engineering-skills.md).
 
+v0.9.1 sharpens `mobile-web-shell`; dedupe checklist in `authoring-project-rules` / `integrating-development-harness`.
+
 After substantial work in a **consumer** repo, use skill `harness2-improvement-proposal` to draft package improvements (Harness2 loop).
 
 All bundle text is English — see [English Language](/okf/harness-rules/english-language.md).

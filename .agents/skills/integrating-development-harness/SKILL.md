@@ -21,16 +21,17 @@ Follow the playbook [Consumer Integration](/okf/guides/consumer-integration.md).
 
 1. Ensure APM CLI: `curl -sSL https://aka.ms/apm-unix | sh` if `apm` missing  
 2. Create/update root `apm.yml`:
-   - `dependencies.apm`: `BigAl42/development-harness#v0.9.0` (or newer tag the user names)
+   - `dependencies.apm`: `BigAl42/development-harness#v0.9.1` (or newer tag the user names)
    - Default `targets: [cursor]`; add `windsurf` when the user uses **Devin Desktop**  
 3. Run `apm install`, then `apm compile --validate`, then `apm compile`  
 4. Commit `apm.yml` and `apm.lock.yaml`  
-5. Deduplicate local `.cursor/rules/` and `AGENTS.md` using the playbook checklist  
-6. Put **project skills** under **`.agents/skills/<name>/SKILL.md`** — not only `.cursor/skills/`  
-7. Keep concrete quality-gate **commands** and stack/domain rules in the consumer  
-8. If UI product and root `DESIGN.md` is missing, use skill `authoring-design-md` (ask if unclear)  
-9. Document deploy Strategy A or B in consumer README (one sentence)  
-10. Open a PR: harness dep + dedupe summary; no unrelated product work  
+5. Deduplicate local `.cursor/rules/` and `AGENTS.md` using the playbook checklist; use skill `authoring-project-rules` dedupe checklist  
+6. Harness skills land in **`.agents/skills/`** — remove duplicate copies under `.cursor/skills/` with the same `name:`  
+7. Put **new project-only** skills under `.agents/skills/` (or `.cursor/skills/` when Cursor-only per policy)  
+8. Keep concrete quality-gate **commands** and stack/domain rules in the consumer  
+9. If UI product and root `DESIGN.md` is missing, use skill `authoring-design-md` (ask if unclear)  
+10. Document deploy Strategy A or B in consumer README (one sentence)  
+11. Open a PR: harness dep + dedupe summary; no unrelated product work  
 
 ## Devin notes
 

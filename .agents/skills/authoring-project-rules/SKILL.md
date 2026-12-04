@@ -22,6 +22,13 @@ Playbook: [Authoring Project Rules](/okf/guides/authoring-project-rules.md).
 3. Remove redundant local rules that only repeat harness prose
 4. Keep German or other locale in project rules when the product team uses them
 
+## Dedupe checklist (after harness bump)
+
+- Delete `.cursor/skills/<name>/` when the same skill ships from harness → `.agents/skills/`
+- Trim project `.mdc` to one paragraph + harness rule ID + local paths (see `list-page-ux` / `form-modal-pattern` in project-tracker)
+- Keep host-specific flows (e.g. deploy to one VPS) as **project** skills only
+- Run `apm install` before editing; never patch generated harness `.mdc` bodies for “fixes”
+
 ## Do not
 
 - Hand-edit generated harness `.mdc` files

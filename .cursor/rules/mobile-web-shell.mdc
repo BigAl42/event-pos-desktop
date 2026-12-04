@@ -12,6 +12,6 @@ globs:
 
 # Harness Rule: Mobile Web Shell
 
-Portal fixed overlays to `document.body`. Avoid `position: fixed` under `backdrop-blur`/`filter`/`transform` on iOS. Safe-area insets; ~44px touch targets; inputs ≥16px font.
+Portal fixed overlays to `document.body`. Avoid `position: fixed` under `backdrop-blur`/`filter`/`transform` on iOS. Safe-area insets; ~44px touch targets; inputs ≥16px font. Narrow forms stack; locale decimals in domain layer; dropdowns under fields; no sticky tabs covering scroll on small screens.
 
 Source: `okf/harness-rules/mobile-web-shell.md`
