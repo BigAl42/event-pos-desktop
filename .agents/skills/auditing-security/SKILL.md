@@ -125,3 +125,17 @@ Pro Finding: **Datei:Zeile**, Kurzbeschreibung, empfohlener Fix. Keine echten Se
 3. Keine User-Picker über alle Accounts
 4. `npm audit` gelaufen
 5. Report mit Severity + Fix-Hinweisen
+
+## Post-quantum readiness (all repos)
+
+Playbook: [Post-quantum readiness](/okf/guides/post-quantum-readiness.md). Consumer file: `okf/security/crypto-inventory.md`.
+
+| Check | Pass criteria |
+|-------|----------------|
+| Inventory exists | `okf/security/crypto-inventory.md` lists TLS termination, secrets paths, rotation owner |
+| Public TLS | TLS 1.2+ documented; HSTS on user-facing HTTPS where applicable |
+| Secrets in git | `git ls-files` has no live `.env`, VAPID private keys, PEM private keys |
+| At-rest backups | GCS/upload path documents CMEK or client-side encryption intent |
+| Long-lived asymmetric | RSA/EC certs and VAPID have rotation date; kassensystem-style P2P pins documented |
+| Custom crypto | No hand-rolled KEM/signatures in app source |
+| PQC pilot | Infra doc notes Traefik/Tailscale re-check date for hybrid TLS |

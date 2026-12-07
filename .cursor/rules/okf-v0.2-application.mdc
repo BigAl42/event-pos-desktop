@@ -24,6 +24,7 @@ globs:
 1. Edit harness rule in `okf/harness-rules/`
 2. Mirror `.apm/instructions/` (`harnessRule` + `source` in frontmatter)
 3. Run `apm compile --validate` then `apm install` — targets are generated, not edited manually
+4. If `apm.yml` version / consumer pin `#vX.Y.Z` changes: after merge, push annotated Git tag `vX.Y.Z` on that commit (required for remote `apm install`)
 
 Write bundle content in English.
 

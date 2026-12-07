@@ -21,7 +21,7 @@ Follow the playbook [Consumer Integration](/okf/guides/consumer-integration.md).
 
 1. Ensure APM CLI: `curl -sSL https://aka.ms/apm-unix | sh` if `apm` missing  
 2. Create/update root `apm.yml`:
-   - `dependencies.apm`: `BigAl42/development-harness#v0.9.1` (or newer tag the user names)
+   - `dependencies.apm`: `BigAl42/development-harness#v0.10.0` (or newer tag the user names)
    - Default `targets: [cursor]`; add `windsurf` when the user uses **Devin Desktop**  
 3. Run `apm install`, then `apm compile --validate`, then `apm compile`  
 4. Commit `apm.yml` and `apm.lock.yaml`  

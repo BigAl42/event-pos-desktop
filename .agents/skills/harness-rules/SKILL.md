@@ -48,6 +48,8 @@ v0.9.0 adds: agent engineering skill bundle — see [Agent Engineering Skills](/
 
 v0.9.1 sharpens `mobile-web-shell`; dedupe checklist in `authoring-project-rules` / `integrating-development-harness`.
 
+v0.10.0 adds: rule `secrets-and-crypto-hygiene`, guides `post-quantum-readiness`, `crypto-inventory-template`; PQC checklist in skill `auditing-security`.
+
 After substantial work in a **consumer** repo, use skill `harness2-improvement-proposal` to draft package improvements (Harness2 loop).
 
 All bundle text is English — see [English Language](/okf/harness-rules/english-language.md).
