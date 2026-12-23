@@ -10,7 +10,7 @@ user-invocable: true
 
 Confirm the `okf/` tree matches project conventions before merge.
 
-Playbook: [OKF bundle operations](/okf/guides/okf-bundle-operations.md).
+Playbook: [OKF bundle operations](references/okf-bundle-operations.md).
 
 ## Detect the validator
 
@@ -18,7 +18,7 @@ Check in order:
 
 1. `package.json` scripts — e.g. `test:okf`, `validate:okf`
 2. `AGENTS.md` or project OKF rule — documented command
-3. Common paths: `scripts/test-okf-bundle.ts`, `scripts/validate-okf.mjs`
+3. Common paths: `scripts/test-okf-bundle.ts`, `scripts/validate-okf.mjs`, `scripts/validate-okf.py`
 
 Run whatever the **project** documents. This skill does not assume a single stack.
 
@@ -27,7 +27,7 @@ Run whatever the **project** documents. This skill does not assume a single stac
 - `okf/index.md` and `okf/log.md` exist at bundle root
 - Each domain folder has `index.md` and appears in the root catalog
 - Concept files have YAML frontmatter with `type` and `sources` (or project-equivalent fields)
-- `log.md` only at `okf/` root; reserved names respected
+- reserved `index.md` / `log.md` structure follows the OKF specification
 - Internal links resolve (relative paths)
 
 ## Workflow

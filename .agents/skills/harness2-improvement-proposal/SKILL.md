@@ -10,7 +10,7 @@ description: >-
 
 # Harness2 improvement proposal
 
-Playbook: [Harness2 Improvement Proposal](/okf/guides/harness2-improvement-proposal.md). Model: [Harness2 — Improvement Loop](/okf/concepts/harness2-improvement-loop.md).
+Playbook: [Harness2 Improvement Proposal](references/harness2-improvement-proposal.md). Model: [Harness2 — Improvement Loop](references/harness2-improvement-loop.md).
 
 ## When
 
@@ -38,7 +38,7 @@ Playbook: [Harness2 Improvement Proposal](/okf/guides/harness2-improvement-propo
 
 ## Quality bar for “new harness rule”
 
-- Principle is stack-neutral and fits [tiers](/concepts/harness-rules-model.md)
+- Principle is stack-neutral and fits [tiers](references/harness-rules-model.md)
 - Boundary section says what remains in project rules
 - `sources:` can cite the consumer file that inspired generalization
 

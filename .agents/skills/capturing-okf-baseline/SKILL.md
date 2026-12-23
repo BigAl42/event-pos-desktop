@@ -11,7 +11,7 @@ user-invocable: true
 
 Produce a conformant OKF v0.2 bundle agents can navigate before structural work.
 
-Playbook index: [OKF bundle operations](/okf/guides/okf-bundle-operations.md). Harness rule: `okf-knowledge-workflow`.
+Playbook index: [OKF bundle operations](references/okf-bundle-operations.md). Harness rule: `okf-knowledge-workflow`.
 
 ## When to use
 

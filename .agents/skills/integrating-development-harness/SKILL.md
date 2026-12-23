@@ -8,7 +8,7 @@ description: >-
 
 # Integrating development-harness
 
-Follow the playbook [Consumer Integration](/okf/guides/consumer-integration.md). Deploy policy: [Consumer Harness Policy](/okf/guides/consumer-harness-policy.md).
+Follow the playbook [Consumer Integration](references/consumer-integration.md). Deploy policy: [Consumer Harness Policy](references/consumer-harness-policy.md).
 
 ## When
 
@@ -21,7 +21,7 @@ Follow the playbook [Consumer Integration](/okf/guides/consumer-integration.md).
 
 1. Ensure APM CLI: `curl -sSL https://aka.ms/apm-unix | sh` if `apm` missing  
 2. Create/update root `apm.yml`:
-   - `dependencies.apm`: `BigAl42/development-harness#v0.10.0` (or newer tag the user names)
+   - `dependencies.apm`: `BigAl42/development-harness#v0.12.1` (or newer tag the user names)
    - Default `targets: [cursor]`; add `windsurf` when the user uses **Devin Desktop**  
 3. Run `apm install`, then `apm compile --validate`, then `apm compile`  
 4. Commit `apm.yml` and `apm.lock.yaml`  
@@ -52,9 +52,9 @@ User instruction > consumer project rules / `AGENTS.md` > harness rules > best p
 
 ## Related
 
-- Playbook: `okf/guides/consumer-integration.md`  
-- Reference: `okf/concepts/agents-directory-layout.md`  
+- Playbook: [Consumer Integration](references/consumer-integration.md)
+- Reference: [Harness targets and .agents layout](references/agents-directory-layout.md)
 - Skill `authoring-design-md` — consumer `DESIGN.md`  
-- [Harness Deployment](/okf/reference/harness-deployment.md)  
+- [Harness Deployment](references/harness-deployment.md)
 - Skill `harness-rules` — authoring/maintaining the harness package itself  
-- Skill `authoring-project-rules` — consumer `.mdc` without dupes  
+- Skill `authoring-project-rules` — consumer `.mdc` without dupes

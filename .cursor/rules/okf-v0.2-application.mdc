@@ -1,9 +1,6 @@
 ---
-description: OKF v0.2 + Harness Rules: type required, okf/harness-rules/ as source, targets generated only
-globs:
-  - "okf/**"
-  - ".apm/**"
-  - "apm.yml"
+description: 'OKF v0.2 + Harness Rules: type required, okf/harness-rules/ as source, targets generated only'
+globs: okf/**, .apm/**, apm.yml
 ---
 
 # OKF v0.2 + Harness Rules
@@ -23,11 +20,9 @@ globs:
 
 1. Edit harness rule in `okf/harness-rules/`
 2. Mirror `.apm/instructions/` (`harnessRule` + `source` in frontmatter)
-3. Run `apm compile --validate` then `apm install` — targets are generated, not edited manually
+3. Run `apm run validate` then `apm install` — targets are generated, not edited manually
 4. If `apm.yml` version / consumer pin `#vX.Y.Z` changes: after merge, push annotated Git tag `vX.Y.Z` on that commit (required for remote `apm install`)
 
 Write bundle content in English.
 
 Spec: https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md
-
-Source: `okf/guides/okf-v0.2-application.md`
