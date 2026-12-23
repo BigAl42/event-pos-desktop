@@ -23,7 +23,7 @@ Related: skill `authoring-project-rules` (always-on rules), skill `harness2-impr
 
 | Skill kind | Location |
 |------------|----------|
-| Portable agent procedure (this repo) | `.agents/skills/<slug>/SKILL.md` or `.cursor/skills/` per [Consumer Harness Policy](/okf/guides/consumer-harness-policy.md) |
+| Portable agent procedure (this repo) | `.agents/skills/<slug>/SKILL.md` or `.cursor/skills/` per [Consumer Harness Policy](references/consumer-harness-policy.md) |
 | Improvement to `development-harness` | Proposal + producer PR — not a consumer-only skill |
 
 ## Workflow

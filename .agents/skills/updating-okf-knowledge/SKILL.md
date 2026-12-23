@@ -11,7 +11,7 @@ user-invocable: true
 
 Keep `okf/` current without a full baseline resync.
 
-Playbook: [OKF bundle operations](/okf/guides/okf-bundle-operations.md). Harness rule: `okf-knowledge-workflow`.
+Playbook: [OKF bundle operations](references/okf-bundle-operations.md). Harness rule: `okf-knowledge-workflow`.
 
 ## When to use
 

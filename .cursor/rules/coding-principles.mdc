@@ -1,6 +1,6 @@
 ---
-description: Harness Rule: Coding — minimal scope, no over-engineering, project conventions
-globs: "**"
+description: 'Harness Rule: Coding — minimal scope, no over-engineering, project conventions'
+alwaysApply: true
 ---
 
 # Harness Rule: Coding Principles
@@ -10,5 +10,3 @@ globs: "**"
 3. Read and match project conventions
 4. Comments only for non-obvious logic (in English)
 5. Tests only when meaningful
-
-Source: `okf/harness-rules/coding-principles.md`

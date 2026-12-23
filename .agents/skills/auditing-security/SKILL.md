@@ -128,7 +128,7 @@ Pro Finding: **Datei:Zeile**, Kurzbeschreibung, empfohlener Fix. Keine echten Se
 
 ## Post-quantum readiness (all repos)
 
-Playbook: [Post-quantum readiness](/okf/guides/post-quantum-readiness.md). Consumer file: `okf/security/crypto-inventory.md`.
+Playbook: [Post-quantum readiness](references/post-quantum-readiness.md). Consumer file: `okf/security/crypto-inventory.md`.
 
 | Check | Pass criteria |
 |-------|----------------|

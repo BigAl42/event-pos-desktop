@@ -16,7 +16,7 @@ Catalog for third-party ideas: [awesome-cursor-skills](https://github.com/spence
 
 Check **`.agents/skills/`** (harness from APM) and **`.cursor/skills/`** (project-specific) before proposing downloads.
 
-Index of portable harness agent skills: playbook [Agent Engineering Skills](/okf/guides/agent-engineering-skills.md).
+Index of portable harness agent skills: playbook [Agent Engineering Skills](references/agent-engineering-skills.md).
 
 ## Triggers
 

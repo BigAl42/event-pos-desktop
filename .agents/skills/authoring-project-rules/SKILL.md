@@ -7,7 +7,7 @@ description: >-
 
 # Authoring project rules
 
-Playbook: [Authoring Project Rules](/okf/guides/authoring-project-rules.md).
+Playbook: [Authoring Project Rules](references/authoring-project-rules.md).
 
 ## When
 
@@ -37,4 +37,4 @@ Playbook: [Authoring Project Rules](/okf/guides/authoring-project-rules.md).
 ## Related
 
 - Skill `integrating-development-harness`
-- Playbook [Consumer Integration](/okf/guides/consumer-integration.md)
+- Playbook [Consumer Integration](references/consumer-integration.md)

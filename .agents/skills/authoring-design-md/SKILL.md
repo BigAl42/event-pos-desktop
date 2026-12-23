@@ -8,7 +8,7 @@ description: >-
 
 # Authoring DESIGN.md
 
-Follow playbook [Applying DESIGN.md](/okf/guides/design-md-application.md). Spec: https://github.com/google-labs-code/design.md
+Follow playbook [Applying DESIGN.md](references/design-md-application.md). Spec: https://github.com/google-labs-code/design.md
 
 ## When
 
@@ -35,4 +35,4 @@ Follow playbook [Applying DESIGN.md](/okf/guides/design-md-application.md). Spec
 ## Related
 
 - Harness rule `design-md`  
-- Playbook `okf/guides/design-md-application.md`
+- Playbook [Applying DESIGN.md](references/design-md-application.md)

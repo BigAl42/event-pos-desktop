@@ -11,7 +11,7 @@ user-invocable: true
 
 One **short** root file answers: “How does the app work right now?”
 
-Playbook: [Living Project Summary](/okf/guides/living-project-summary.md).
+Playbook: [Living Project Summary](references/living-project-summary.md).
 
 ## When to update (same change set as the code)
 
