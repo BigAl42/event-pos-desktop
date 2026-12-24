@@ -32,6 +32,7 @@ Use this skill when you want the agent to keep working autonomously until a spec
 ## Rules for the Loop
 
 - **Maximum 10 iterations** — if after 10 attempts the command still fails, stop and report what's blocking progress. Something fundamental is wrong and needs human input.
+- **Stop earlier on stalls** — if the same failure repeats without new information, or the error count increases twice in a row, stop and reassess instead of burning budget.
 - **Fix one thing at a time** — don't try to fix all errors at once. Fix the first error, re-run, and see if the fix resolves downstream errors too.
 - **Don't delete tests** — if a test is failing, fix the code to make it pass. Don't modify the test unless the test itself is clearly wrong (testing old behavior that was intentionally changed).
 - **Don't suppress errors** — don't add `@ts-ignore`, `eslint-disable`, or `any` types to silence errors. Fix the actual problem.
