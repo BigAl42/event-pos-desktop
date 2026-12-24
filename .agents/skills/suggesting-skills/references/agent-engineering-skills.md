@@ -33,6 +33,13 @@ Technology-agnostic skills deployed via `apm install` → **`.agents/skills/`**.
 | `api-smoke-testing` | HTTP/API smoke |
 | `verifying-in-browser` | UI verify after changes |
 
+## Planning and governance
+
+| Skill | Use when |
+|-------|----------|
+| `planning-and-specifying-changes` | Plan/spec non-trivial changes before implementation |
+| `authoring-invariants` | Declare and enforce hard invariants |
+
 ## Ship and collaboration
 
 | Skill | Use when |

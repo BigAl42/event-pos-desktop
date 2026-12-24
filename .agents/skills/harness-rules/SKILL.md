@@ -60,6 +60,8 @@ v0.12.0 adds: behavioral eval scenarios, context budgets, enforcement classifica
 
 v0.12.1 makes `evaluating-harness-behavior` consumer-aware: trace replay uses the materialized `apm_modules` evaluator path, while scenario authoring stays in the producer checkout.
 
+v0.13.0 adds: hard invariants and enforcement authoring, planning/specification for non-trivial changes, data migration safety, and loop/cost budgets.
+
 After substantial work in a **consumer** repo, use skill `harness2-improvement-proposal` to draft package improvements (Harness2 loop).
 
 All bundle text is English — see [English Language](references/english-language.md).

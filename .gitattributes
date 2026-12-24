@@ -9,6 +9,8 @@
 /.agents/skills/authoring-design-md/LICENSE linguist-generated
 /.agents/skills/authoring-design-md/SKILL.md linguist-generated
 /.agents/skills/authoring-design-md/references/design-md-application.md linguist-generated
+/.agents/skills/authoring-invariants/LICENSE linguist-generated
+/.agents/skills/authoring-invariants/SKILL.md linguist-generated
 /.agents/skills/authoring-project-rules/LICENSE linguist-generated
 /.agents/skills/authoring-project-rules/SKILL.md linguist-generated
 /.agents/skills/authoring-project-rules/references/authoring-project-rules.md linguist-generated
@@ -54,6 +56,8 @@
 /.agents/skills/maintaining-living-project-summary/references/living-project-summary.md linguist-generated
 /.agents/skills/parallel-code-review/LICENSE linguist-generated
 /.agents/skills/parallel-code-review/SKILL.md linguist-generated
+/.agents/skills/planning-and-specifying-changes/LICENSE linguist-generated
+/.agents/skills/planning-and-specifying-changes/SKILL.md linguist-generated
 /.agents/skills/responsive-testing/LICENSE linguist-generated
 /.agents/skills/responsive-testing/SKILL.md linguist-generated
 /.agents/skills/reviewing-code/LICENSE linguist-generated
@@ -82,14 +86,17 @@
 /.cursor/rules/communication.mdc linguist-generated
 /.cursor/rules/consumer-integration.mdc linguist-generated
 /.cursor/rules/context-reasoning.mdc linguist-generated
+/.cursor/rules/data-migration-safety.mdc linguist-generated
 /.cursor/rules/design-md-application.mdc linguist-generated
 /.cursor/rules/design-md.mdc linguist-generated
 /.cursor/rules/domain-logic-first.mdc linguist-generated
 /.cursor/rules/english-language.mdc linguist-generated
+/.cursor/rules/hard-invariants.mdc linguist-generated
 /.cursor/rules/instruction-following.mdc linguist-generated
 /.cursor/rules/integration-path-verification.mdc linguist-generated
 /.cursor/rules/interactive-crud-completeness.mdc linguist-generated
 /.cursor/rules/list-catalog-ux.mdc linguist-generated
+/.cursor/rules/loop-and-cost-budgets.mdc linguist-generated
 /.cursor/rules/mobile-web-shell.mdc linguist-generated
 /.cursor/rules/okf-knowledge-workflow.mdc linguist-generated
 /.cursor/rules/okf-v0.2-application.mdc linguist-generated

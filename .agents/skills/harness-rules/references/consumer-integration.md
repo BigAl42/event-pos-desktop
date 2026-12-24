@@ -28,7 +28,7 @@ curl -sSL https://aka.ms/apm-unix | sh   # if APM CLI missing
 Pin a **released** Git tag (prefer SemVer). The tag must exist on GitHub (`refs/tags/vX.Y.Z`); `apm install` clones with `--branch=vX.Y.Z`. A maintainer version bump without pushing the tag causes install failure.
 
 ```text
-BigAl42/development-harness#v0.12.1
+BigAl42/development-harness#v0.13.0
 # or: BigAl42/development-harness#latest
 ```
 
@@ -45,7 +45,7 @@ targets:
   - cursor
 dependencies:
   apm:
-    - BigAl42/development-harness#v0.12.1
+    - BigAl42/development-harness#v0.13.0
   mcp: []
 ```
 
@@ -59,7 +59,7 @@ targets:
   - windsurf
 dependencies:
   apm:
-    - BigAl42/development-harness#v0.12.1
+    - BigAl42/development-harness#v0.13.0
   mcp: []
 ```
 

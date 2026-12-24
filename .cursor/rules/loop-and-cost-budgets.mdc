@@ -1,0 +1,8 @@
+---
+description: 'Harness Rule: Bound autonomous loops and fan-out with success criteria, budgets, and stop conditions'
+alwaysApply: true
+---
+
+# Harness Rule: Loop and Cost Budgets
+
+Before autonomous retries, watchers, eval matrices, or child-agent fan-out, define success, budget, progress and stop conditions. Stop on repeated failure or missing authority; report evidence and the next decision instead of grinding without bounds.

@@ -1,0 +1,8 @@
+---
+description: 'Harness Rule: Preserve user data; destructive production operations require explicit approval and recovery planning'
+alwaysApply: true
+---
+
+# Harness Rule: Data Migration Safety
+
+Prefer additive, backward-compatible migrations and expand/contract deploy ordering. Never drop, delete, reset, or rewrite production/shared user data without explicit operation-specific approval, backup or recovery planning, and post-migration verification.
